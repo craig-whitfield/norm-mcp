@@ -1,0 +1,45 @@
+{
+  "name": "@agentutil/norm-mcp",
+  "version": "1.0.0",
+  "mcpName": "net.agentutil/norm-mcp",
+  "type": "module",
+  "description": "MCP server — statistical baselines for autonomous AI agents to detect anomalies",
+  "author": "Craig Whitfield <craig.whitfield@protonmail.com> (https://norm.agentutil.net)",
+  "license": "MIT",
+  "homepage": "https://norm.agentutil.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craig-whitfield/norm-mcp"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "norm-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "baselines",
+    "anomaly-detection"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
